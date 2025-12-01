@@ -1,0 +1,2 @@
+これは　スラローム競技の採点用　webappです。
+LibreOffice Calcを使いsheetにoutlookMAILを取り込むためのwebアプリです
